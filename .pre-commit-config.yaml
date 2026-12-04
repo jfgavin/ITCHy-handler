@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: verilator-lint
+        name: verilator --lint-only
+        entry: verilator --lint-only -Wall -Wno-MULTITOP -Irtl
+        language: system
+        types_or: [verilog, system-verilog]

@@ -1,0 +1,21 @@
+[project]
+name = "itchy-handler"
+version = "0.1"
+requires-python = ">=3.13"
+dependencies = [
+    "cocotb~=2.1",
+    "cocotbext-axi~=0.1.28",
+]
+
+[project.optional-dependencies]
+dev = ["pre-commit"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["model*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tb"]

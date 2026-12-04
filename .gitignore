@@ -1,0 +1,7 @@
+**.egg-info
+__pycache__/
+sim_build/
+*.vcd
+*.fst
+.pytest_cache/
+docs
